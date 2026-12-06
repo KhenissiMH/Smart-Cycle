@@ -16,23 +16,18 @@ computes statistics, and saves its state to a text file.
 
 ## Build and run
 
-Requirements: `gcc` with C11 support, and `make`.
-
-```bash
-make
-./recycling_center
-```
-
-Without `make`:
+Requirements: `gcc` with C11 support.
 
 ```bash
 gcc -Wall -Wextra -std=c11 main.c waste_types.c queue.c sorting.c \
     decontamination.c stations.c deliveries.c search.c stats.c storage.c \
-    -o recycling_center
+    -o smartCycle
+./smartCycle
 ```
 
-`deliveries.txt` must be in the working directory. A prebuilt Windows
-executable is also included in the repository.
+On Windows, a prebuilt `smartCycle.exe` is included. Run it from the folder
+that contains `deliveries.txt`, because the program loads it from the working
+directory.
 
 ## Requirements coverage
 
@@ -142,5 +137,7 @@ smartCycle/
 ├── storage.c/h          storage capacity and alerts
 ├── search.c/h           BST search, sort by weight and score
 ├── stats.c/h            statistics
-└── deliveries.txt       sample data (50 deliveries)
+├── deliveries.txt       sample data (50 deliveries)
+├── smartCycle.exe       prebuilt Windows executable
+└── README.md
 ```
